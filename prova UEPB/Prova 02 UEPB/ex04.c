@@ -1,50 +1,47 @@
-/*O programa deve ler um inteiro N tal que 1 ≤ N ≤100. Caso o valor esteja fora do
-intervalo, repita a leitura ate ser valido.
-Depois, o usuario tera no maximo N tentativas para digitar um inteiro X que satisfaca simultaneamente:
-•X e par;
-•10 ≤X ≤50.
-Assim que aparecer um valor valido, o programa deve encerrar e imprimir SUCESSO.
-Se as N tentativas acabarem sem sucesso, imprima FALHA.
+/*Um robo inicia na posicao 0. Leia um inteiro K (K ≥1) que representa a quantidade
+de comandos. Em seguida, leia K inteiros, K (passos), um por linha.
+Regras:
+•No 1º, 3º, 5º, ... comando ( ́ındices  ́ımpares), o robo avanca: pos+ = p.
+•No 2º, 4º, 6º, ... comando ( ́ındices pares), o robo recua: pos−= p.
+Ao final, imprima:
+•a posicao final;
+•a maior posicao atingida em qualquer momento (inclusive durante o percurso).
 Entrada:
-•um inteiro N (com validacao);
-•depois, ate N inteiros (as tentativas).
-Sa ́ıda: SUCESSO ou FALHA.
+
+•um inteiro K;
+•K inteiros p, um por linha.
+Saıda: em uma linha, separados por espaco: pos final maior pos.
 Exemplo
 Entrada
 5
-11
-27
-52
-40
+3
+2
+10
+5
+1
 Saıda
-SUCESSO*/
+7 11*/
 
 #include <stdio.h>
 #include <stdlib.h>
 
 int main() {
     system("chcp 65001");
-    int n,x;
+    int K_comandos,K_passos;
+    int pos_final = 0, maior_pos = 0;
 
-    printf("Informe o valor de N: ");
-    scanf("%d",&n);
-
-while (n < 1 || n > 100) {
-    printf("Número Inválido! Informe outro número: ");
-    scanf("%d", &n);
-}
-
-for (int k = 1; k <= n; k++) {
-    printf("Informe o valor de X: ");
-    scanf("%d", &x);
-    if (x % 2 == 0 && x >= 10 && x <= 50) {
-        printf("SUCESSO\n");
+    printf("Informe a quantidade de comandos: ");
+    scanf("%d",&K_comandos);
+    if(K_comandos < 1) {
         return 0;
     }
-}
 
-printf("FALHA\n");
-     
+    for(int k = 1; k <= K_comandos; k++) {
+        printf("Informe a quantidade de passos: ");
+        scanf("%d",&K_passos);
+        
+    }
+
     system("pause");
     return 0;
 }
