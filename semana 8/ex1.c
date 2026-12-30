@@ -4,7 +4,7 @@ cálculo da média deve ser realizado através de um subprograma.*/
 #include <stdio.h>
 #include <stdlib.h>
 
-int media (float num1,float num2,float num3) {
+float media (float num1,float num2,float num3) {
     float calculoMedia = (num1 + num2 + num3) / 3.0;
     return calculoMedia;
 }
