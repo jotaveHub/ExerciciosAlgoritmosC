@@ -1,13 +1,13 @@
 /*
-Quest�o 47:
+Questão 47:
 
-Um banco est� realizando uma grande promo��o em seus financiamentos. Ele financia
-qualquer valor em 5 presta��es. O valor da primeira presta��o corresponde � 20% do
-valor do empr�stimo. Os valores das demais presta��es correspondem ao valor da
-parcela anterior acrescido de uma taxa de juros de 7%. Com base nestas informa��es,
+Um banco está realizando uma grande promoção em seus financiamentos. Ele financia
+qualquer valor em 5 prestações. O valor da primeira prestação corresponde à 20% do
+valor do empréstimo. Os valores das demais prestações correspondem ao valor da
+parcela anterior acrescido de uma taxa de juros de 7%. Com base nestas informações,
 escreva um programa que leia o valor a ser financiado por um cliente e calcule: o valor
-de cada presta��o, o valor total que o cliente vai pagar pelo empr�stimo e o total de
-juros que o cliente vai pagar pelo empr�stimo. 
+de cada prestação, o valor total que o cliente vai pagar pelo empréstimo e o total de
+juros que o cliente vai pagar pelo empréstimo. 
 
 20% => 20 / 100 = 0.2
 107% => 107 / 100 = 1.07
